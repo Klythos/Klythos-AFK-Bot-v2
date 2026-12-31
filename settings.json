@@ -7,8 +7,7 @@
     "type": "offline"
   },
   "server": {
-    "ip": "CraftsmanSMP.aternos.me.m
-",
+    "ip": "CraftsmanSMP.aternos.me",
     "port": 11486,
     "version": "1.21.1"
   },
